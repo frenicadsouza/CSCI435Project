@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['violation']
+
+roboflow:
+  workspace: gun-and-violence-detection
+  project: gun-and-violence-detection-not7e
+  version: 10
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/gun-and-violence-detection/gun-and-violence-detection-not7e/dataset/10
